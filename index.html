@@ -64,5 +64,15 @@ var any=false;
   if(!a.getAttribute('href')){a.hidden=true}else{any=true}});
 if(!any)document.getElementById('soon').hidden=false;
 </script>
+<script>
+// метрика: просмотр и нажатия -> book.trafikator.com/t (без личных данных)
+(function(){var v;try{v=localStorage.jk_v||(localStorage.jk_v=Math.random().toString(36).slice(2,12))}catch(e){v=''}
+var s=(new URLSearchParams(location.search)).get('s')||'';
+function hit(e){var u='https://book.trafikator.com/t?e='+e+'&v='+v+'&s='+encodeURIComponent(s)+'&r='+encodeURIComponent(document.referrer||'');
+try{fetch(u,{mode:'no-cors',keepalive:true})}catch(x){new Image().src=u}}
+window.jkHit=hit;hit('view');
+[['pay-card','card'],['pay-paypal','paypal']].forEach(function(p){var a=document.getElementById(p[0]);if(a)a.addEventListener('click',function(){hit(p[1])})});
+})();
+</script>
 </body>
 </html>
