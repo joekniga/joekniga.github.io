@@ -1,78 +1,695 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Джо · книга «Как говорить с мужчинами»</title>
-<meta name="description" content="Книга «Как говорить с мужчинами»: что мужчины думают, но не говорят.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<title>Как говорить с мужчинами — книга Жоао Ногейры</title>
+<meta name="description" content="Как общаться с мужчиной, чтобы он давал больше внимания, усилий и готовности быть рядом. Книга PDF на русском, $19.">
 <meta property="og:title" content="Книга «Как говорить с мужчинами»">
-<meta property="og:description" content="Что мужчины думают, но не говорят.">
+<meta property="og:description" content="Что мужчины думают, но не говорят. PDF на русском, сразу после оплаты.">
 <meta property="og:image" content="https://joekniga.github.io/cover.webp">
-<meta name="theme-color" content="#180e1e">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+<meta name="theme-color" content="#E85A8F">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600;1,700&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet">
 <style>
-:root{--bg:#180e1e;--card:#24172c;--pink:#d9798f;--pink2:#e993a7;--text:#f6eef2;--muted:#b9a7b3}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{background:var(--bg);color:var(--text);font-family:Montserrat,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
-body{min-height:100vh;display:flex;justify-content:center;padding:28px 18px calc(28px + env(safe-area-inset-bottom));
- background:radial-gradient(120% 60% at 50% 0%,#3a1f36 0%,var(--bg) 60%)}
-main{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.cover{width:62%;max-width:250px;height:auto;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.55);margin-bottom:6px}
-h1{font-size:21px;font-weight:800;text-align:center;line-height:1.25}
-h1 span{color:var(--pink2)}
-.sub{font-size:14px;color:var(--muted);text-align:center;line-height:1.45;margin-bottom:6px}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;padding:14px 18px;border-radius:16px;
- font-weight:700;font-size:16px;text-decoration:none;text-align:center;transition:transform .12s ease,filter .12s ease}
-.btn:active{transform:scale(.98)}
-.btn.main{background:var(--pink);color:#1a0d14;box-shadow:0 8px 24px rgba(217,121,143,.35)}
-.btn.main:hover{filter:brightness(1.06)}
-.btn.alt{background:var(--card);color:var(--text);border:1px solid #3a2a40}
-.btn.alt:hover{border-color:var(--pink)}
-.btn{flex-direction:column;gap:2px}
-.btn small{display:block;font-weight:500;font-size:12px;opacity:.78;margin-top:1px}
-.pays{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:2px}
-.pays span{display:inline-flex;align-items:center;gap:4px;height:26px;padding:0 9px;border-radius:7px;background:#fff;color:#1a1f71;font:800 12px/1 Montserrat,system-ui,sans-serif;letter-spacing:.2px}
+
+*{margin:0;padding:0;box-sizing:border-box}
+:root{color-scheme:light only}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:#fff;-webkit-font-smoothing:antialiased}
+
+/* ============ HERO ============ */
+.hero{background:#E85A8F;padding:40px 12px 30px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero-inner{width:100%;max-width:1000px;display:flex;flex-direction:column;align-items:center}
+.line1{font-weight:900;font-size:32px;color:#fff;text-transform:uppercase;letter-spacing:-1px;line-height:1;margin-bottom:8px}
+.line2{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:5px;flex-wrap:wrap}
+.fucking{font-weight:800;font-size:26px;color:#E85A8F;background:#fff;padding:5px 15px;display:inline-block;transform:rotate(-6deg);text-transform:uppercase;letter-spacing:-1px}
+.line3{font-weight:900;font-size:38px;color:#fff;text-transform:uppercase;letter-spacing:-2px;line-height:.9;border-bottom:5px solid #FFD93D;display:inline-block;padding-bottom:5px}
+.subheadline{font-weight:700;font-size:20px;color:#fff;margin-top:12px;line-height:1.3;max-width:640px}
+.book-image{max-width:220px;width:70%;height:auto;filter:drop-shadow(0 12px 25px rgba(0,0,0,.3));transform:rotate(-3deg);margin:22px 0 6px}
+.cta-button{display:inline-block;background:#fff;color:#E85A8F;font-weight:700;font-size:18px;padding:16px 32px;border-radius:50px;text-decoration:none;margin-top:15px;box-shadow:0 8px 20px rgba(0,0,0,.2);transition:transform .2s,box-shadow .2s;text-align:center}
+.cta-button:hover{transform:translateY(-2px);box-shadow:0 12px 25px rgba(0,0,0,.25)}
+.social-proof{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:14px;color:#fff;margin-top:14px;opacity:.9}
+
+/* ============ INTRO ============ */
+.intro-wrapper{background:linear-gradient(180deg,#FDF2F6 0%,#fff 100%);padding:70px 20px;overflow-x:hidden}
+.intro-container{max-width:680px;margin:0 auto}
+.intro-headline{font-size:clamp(26px,6vw,38px);font-weight:800;color:#1a1a1a;line-height:1.25;margin:0 0 26px;letter-spacing:-.5px}
+.intro-headline-small{font-size:clamp(22px,5vw,32px);font-weight:700;color:#1a1a1a;line-height:1.3;margin:0 0 24px;letter-spacing:-.3px}
+.intro-headline em,.intro-headline-small em{font-style:italic;color:#E85A8F}
+.intro-text{font-size:17px;line-height:1.75;color:#444;margin:0 0 20px}
+.intro-text strong{color:#1a1a1a;font-weight:600}
+.intro-punch{font-size:18px;font-weight:600;color:#1a1a1a;margin:0 0 20px;line-height:1.6}
+.intro-divider{width:60px;height:3px;background:#E85A8F;margin:44px 0;border:none}
+.intro-reveal{font-size:clamp(30px,7vw,48px);font-weight:800;color:#E85A8F;line-height:1.15;margin:24px 0 28px;letter-spacing:-1px}
+.intro-benefits{background:#fff;border-radius:16px;padding:32px 28px;margin:36px 0;box-shadow:0 4px 24px rgba(232,90,143,.08);border:1px solid rgba(232,90,143,.1)}
+.intro-benefit{margin-bottom:26px}.intro-benefit:last-child{margin-bottom:0}
+.intro-benefit-label{font-size:18px;font-weight:700;color:#1a1a1a;margin:0 0 8px}
+.intro-benefit-text{font-size:15px;line-height:1.7;color:#555;margin:0}
+.intro-close{text-align:center;margin-top:46px;padding-top:46px;border-top:1px solid rgba(232,90,143,.15)}
+.intro-close-headline{font-size:clamp(24px,5.5vw,34px);font-weight:800;color:#1a1a1a;line-height:1.3;margin:0 0 20px}
+.intro-close-text{font-size:17px;line-height:1.7;color:#555;margin:0 auto 22px;max-width:520px}
+.intro-close-text strong{color:#1a1a1a;font-weight:600}
+.intro-book-showcase{display:flex;flex-direction:column;align-items:center;gap:28px;margin:36px 0}
+.intro-book-img{max-width:220px;width:100%;filter:drop-shadow(0 20px 40px rgba(0,0,0,.15))}
+.intro-value-list{list-style:none;text-align:left;max-width:520px;width:100%}
+.intro-value-item{display:flex;align-items:flex-start;gap:14px;margin-bottom:18px}.intro-value-item:last-child{margin-bottom:0}
+.intro-value-icon{flex-shrink:0;width:24px;height:24px;background:#E85A8F;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.intro-value-icon svg{width:14px;height:14px;fill:#fff}
+.intro-value-text{font-size:15px;line-height:1.65;color:#444}
+.intro-value-text strong{color:#1a1a1a;font-weight:600}
+.intro-cta-btn{display:inline-block;background:#E85A8F;color:#fff;font-size:17px;font-weight:600;text-decoration:none;padding:18px 48px;border-radius:50px;transition:all .3s;box-shadow:0 4px 20px rgba(232,90,143,.35);border:none;cursor:pointer}
+.intro-cta-btn:hover{background:#d64a7d;transform:translateY(-2px);box-shadow:0 6px 28px rgba(232,90,143,.45)}
+
+/* ============ PARTS ============ */
+.parts-wrapper{background:#E85A8F;padding:56px 20px;overflow-x:hidden}
+.parts-inner{max-width:800px;margin:0 auto}
+.parts-headline{font-size:clamp(28px,7vw,42px);font-weight:800;text-align:center;margin-bottom:40px;color:#fff}
+.parts-card{margin-bottom:46px}
+.parts-label{display:inline-block;background:#fff;color:#E85A8F;padding:12px 26px;border-radius:8px;font-size:16px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:-10px;position:relative;z-index:2;transform:rotate(-2deg)}
+.parts-card:nth-child(even) .parts-label{transform:rotate(2deg)}
+.parts-box{background:rgba(255,255,255,.95);border-radius:20px;padding:34px 28px;box-shadow:0 15px 40px rgba(0,0,0,.15)}
+.parts-title-row{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.parts-icon{width:48px;height:48px;flex-shrink:0}
+.parts-title{font-size:clamp(20px,4.6vw,28px);font-weight:800;color:#2d2d2d;line-height:1.2}
+.parts-description{color:#555;font-size:17px;margin-bottom:24px;line-height:1.7;font-weight:500}
+.parts-description strong{color:#E85A8F;font-weight:700}
+.parts-cta{display:block;background:#E85A8F;color:#fff;text-align:center;padding:18px 40px;border-radius:50px;font-size:17px;font-weight:700;text-decoration:none;text-transform:uppercase;letter-spacing:1px;transition:all .3s;margin:0 0 24px;box-shadow:0 8px 20px rgba(232,90,143,.3)}
+.parts-cta:hover{background:#d64a7f;transform:translateY(-2px);box-shadow:0 12px 30px rgba(232,90,143,.4)}
+.parts-preview{background:#FFF5F8;border-radius:16px;padding:26px;border-left:4px solid #E85A8F}
+.parts-preview-label{font-size:17px;font-weight:800;color:#E85A8F;margin-bottom:18px;text-transform:uppercase;letter-spacing:1px}
+.parts-bullets{list-style:none}
+.parts-bullets li{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px;color:#444;font-size:17px;line-height:1.6;font-weight:500}
+.parts-bullets li:last-child{margin-bottom:0}
+.parts-bullet-dot{width:10px;height:10px;background:#E85A8F;border-radius:50%;flex-shrink:0;margin-top:6px}
+.parts-bullets li strong{color:#2d2d2d;font-weight:700}
+.parts-bonus{background:#FFF8E7;border-left:4px solid #FFD93D;padding:18px 20px;border-radius:0 8px 8px 0;margin-top:18px;font-size:16px;color:#666}
+.parts-bonus strong{color:#333}
+
+/* ============ TESTIMONIALS ============ */
+.testi-wrapper{background:#FDF2F6;padding:56px 0;overflow:hidden;max-width:100vw}
+.testi-header{text-align:center;padding:0 20px;margin-bottom:36px}
+.testi-label,.about-label,.faq-label{display:inline-block;background:#E85A8F;color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;padding:6px 14px;border-radius:4px;margin-bottom:16px}
+.testi-headline{font-size:clamp(26px,6vw,32px);font-weight:800;color:#222;margin:0 0 8px;line-height:1.25}
+.testi-subhead{font-size:16px;color:#666}
+.testi-track-container{position:relative;width:100%;overflow:hidden;cursor:grab}
+.testi-track-container:active{cursor:grabbing}
+.testi-track{display:flex;gap:20px;width:max-content;will-change:transform;user-select:none;-webkit-user-select:none}
+.testi-card{flex-shrink:0;width:320px;background:#fff;border-radius:16px;padding:22px;box-shadow:0 4px 20px rgba(0,0,0,.08);user-select:none}
+.testi-card-header{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.testi-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#E85A8F,#F8A5C2);display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;color:#fff;flex-shrink:0}
+.testi-avatar.green{background:linear-gradient(135deg,#2ECC71,#82E0AA)}
+.testi-avatar.orange{background:linear-gradient(135deg,#E67E22,#F5B041)}
+.testi-avatar.blue{background:linear-gradient(135deg,#3498DB,#85C1E9)}
+.testi-avatar.purple{background:linear-gradient(135deg,#9B59B6,#D7BDE2)}
+.testi-info{flex:1;min-width:0}
+.testi-name{font-size:14px;font-weight:700;color:#222;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.testi-location{font-size:12px;color:#888}
+.testi-stars{display:flex;gap:2px;margin-bottom:12px;color:#00B67A}
+.testi-star{width:16px;height:16px}
+.testi-title{font-size:15px;font-weight:700;color:#222;margin:0 0 10px;line-height:1.3}
+.testi-text{font-size:14px;line-height:1.6;color:#555}
+.testi-source{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding-top:14px;border-top:1px solid #f0f0f0;font-size:11px;color:#999;text-transform:uppercase;letter-spacing:.5px}
+.testi-source svg{width:14px;height:14px}
+.testi-card.dm-style{background:#1a1a1a}
+.testi-card.dm-style .testi-title,.testi-card.dm-style .testi-name{color:#fff}
+.testi-card.dm-style .testi-text{color:#ccc}
+.testi-card.dm-style .testi-location{color:#888}
+.testi-card.dm-style .testi-source{border-top-color:#333;color:#666}
+.testi-card.email-style{background:#f8f9fa;border:1px solid #e9ecef}
+
+/* ============ ABOUT ============ */
+.about-wrapper{background:#fff;padding:64px 20px}
+.about-inner{max-width:800px;margin:0 auto}
+.about-headline{font-size:clamp(28px,7vw,36px);font-weight:800;color:#222;margin:0 0 36px;line-height:1.25}
+.about-headline span{color:#E85A8F}
+.about-content{display:flex;flex-direction:column;gap:36px}
+.about-photo-area{display:flex;justify-content:center}
+.about-photo{width:180px;height:180px;border-radius:50%;object-fit:cover;border:5px solid #FFF0F5;box-shadow:0 10px 30px rgba(232,90,143,.2)}
+.about-text{font-size:17px;line-height:1.8;color:#333}
+.about-text p{margin:0 0 22px}.about-text p:last-child{margin-bottom:0}
+.about-text strong{color:#222;font-weight:700}
+.about-highlight{background:#FFF5F8;border-left:4px solid #E85A8F;padding:22px 26px;margin:28px 0;border-radius:0 12px 12px 0}
+.about-highlight p{font-size:17px;font-weight:600;color:#444;margin:0;line-height:1.6}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:36px 0}
+.about-stat{text-align:center;padding:22px 14px;background:#FFF5F8;border-radius:16px}
+.about-stat-number{font-size:32px;font-weight:800;color:#E85A8F;line-height:1;margin-bottom:8px}
+.about-stat-label{font-size:13px;font-weight:600;color:#666;text-transform:uppercase;letter-spacing:.5px}
+.about-books{display:flex;gap:12px;justify-content:center;margin:28px 0;flex-wrap:wrap}
+.about-book-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid #E85A8F;padding:10px 18px;border-radius:50px;font-size:13px;font-weight:600;color:#E85A8F}
+.about-book-badge svg{width:16px;height:16px;fill:currentColor}
+.about-signature{margin-top:36px;padding-top:28px;border-top:2px solid #f0f0f0}
+.about-signature-text{font-size:15px;color:#666;margin:0 0 8px}
+.about-signature-name{font-size:28px;font-style:italic;color:#E85A8F;margin:0}
+.about-signature-title{font-size:14px;color:#888;margin:4px 0 0}
+.about-cta{margin-top:44px;text-align:center}
+.about-cta-quote{font-size:20px;font-weight:500;font-style:italic;color:#555;margin:0 0 26px;line-height:1.5}
+.about-cta-btn,.guarantee-cta-btn{display:inline-block;background:#E85A8F;color:#fff;font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;padding:18px 42px;border-radius:50px;border:none;cursor:pointer;text-decoration:none;transition:all .3s;box-shadow:0 4px 20px rgba(232,90,143,.35)}
+.about-cta-btn:hover,.guarantee-cta-btn:hover{background:#d64a7f;transform:translateY(-2px);box-shadow:0 8px 30px rgba(232,90,143,.45)}
+
+/* ============ GUARANTEE ============ */
+.guarantee-wrapper{background:#fff;padding:50px 20px}
+.guarantee-inner{max-width:800px;margin:0 auto}
+.guarantee-box{background:linear-gradient(135deg,#FFF8FA 0%,#FFF0F5 100%);border:3px solid #E85A8F;border-radius:24px;padding:40px 28px 36px;text-align:center;position:relative;overflow:hidden}
+.guarantee-badge{position:absolute;top:-2px;left:50%;transform:translateX(-50%);background:#E85A8F;color:#fff;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2px;padding:10px 24px;border-radius:0 0 12px 12px}
+.guarantee-icon{width:70px;height:70px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:16px auto 18px;box-shadow:0 8px 30px rgba(232,90,143,.2)}
+.guarantee-icon svg{width:38px;height:38px;color:#E85A8F}
+.guarantee-headline{font-size:clamp(22px,5vw,28px);font-weight:800;color:#222;margin:0 0 6px;line-height:1.2}
+.guarantee-subhead{font-size:17px;font-weight:600;color:#E85A8F;margin:0 0 20px}
+.guarantee-text{font-size:16px;line-height:1.7;color:#444;max-width:600px;margin:0 auto 22px}
+.guarantee-text p{margin:0 0 14px}.guarantee-text p:last-child{margin-bottom:0}
+.guarantee-text strong{color:#222}
+.guarantee-list{display:flex;flex-direction:column;gap:8px;max-width:440px;margin:0 auto 22px;text-align:left}
+.guarantee-list-item{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:#333}
+.guarantee-list-item svg{width:20px;height:20px;min-width:20px;color:#E85A8F}
+.guarantee-btn-outline{display:inline-block;background:#fff;color:#E85A8F;font-size:14px;font-weight:600;padding:14px 32px;border-radius:50px;border:2px solid #E85A8F;cursor:pointer;text-decoration:none;transition:all .3s;margin:24px 0}
+.guarantee-btn-outline:hover{background:#FFF5F8;transform:translateY(-2px)}
+.guarantee-cta{margin-top:26px}
+
+/* ============ FAQ ============ */
+.faq-wrapper{background:#FDF2F6;padding:64px 20px}
+.faq-inner{max-width:750px;margin:0 auto}
+.faq-headline{font-size:clamp(28px,7vw,36px);font-weight:800;color:#222;margin:0 0 36px;line-height:1.25}
+.faq-list{display:flex;flex-direction:column;gap:12px}
+.faq-item{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.06);transition:box-shadow .3s}
+.faq-item:hover{box-shadow:0 4px 20px rgba(0,0,0,.1)}
+.faq-question{width:100%;background:none;border:none;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;text-align:left;gap:16px}
+.faq-question-text{font-size:17px;font-weight:600;color:#222;line-height:1.4}
+.faq-icon{width:28px;height:28px;min-width:28px;border-radius:50%;background:#FDF2F6;display:flex;align-items:center;justify-content:center;transition:all .3s}
+.faq-icon svg{width:14px;height:14px;color:#E85A8F;transition:transform .3s}
+.faq-item.active .faq-icon{background:#E85A8F}
+.faq-item.active .faq-icon svg{color:#fff;transform:rotate(180deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-item.active .faq-answer{max-height:600px}
+.faq-answer-inner{padding:0 22px 22px;font-size:15px;line-height:1.7;color:#555}
+.faq-answer-inner p{margin:0 0 12px}.faq-answer-inner p:last-child{margin-bottom:0}
+.faq-answer-inner strong{color:#333}
+
+/* ============ FOOTER ============ */
+.footer{background:#1a1a1a;color:#B7ADA3;padding:48px 20px 56px;font-size:13px;line-height:1.7}
+.footer-inner{max-width:750px;margin:0 auto}
+.footer h4{color:#fff;font-size:18px;margin-bottom:18px;text-align:center;font-weight:800}
+.footer p{margin-bottom:12px}
+.footer strong{color:#fff}
+.footer a{color:#F8A5C2}
+
+/* ============ STICKY CTA ============ */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:900;background:#E85A8F;padding:12px 20px;text-align:center;box-shadow:0 -4px 20px rgba(0,0,0,.15);transform:translateY(120%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.sticky-cta.show{transform:translateY(0)}
+.sticky-cta a{display:inline-block;background:#fff;color:#E85A8F;font-weight:700;font-size:17px;padding:13px 38px;border-radius:50px;text-decoration:none}
+
+/* ============ PROMO POPUP ============ */
+.promo-popup{position:fixed;bottom:78px;left:20px;background:#fff;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.15);padding:20px;max-width:320px;z-index:950;opacity:0;transform:translateY(20px);visibility:hidden;transition:all .4s}
+.promo-popup.show{opacity:1;transform:translateY(0);visibility:visible}
+.promo-popup-close{position:absolute;top:10px;right:12px;background:none;border:none;font-size:20px;color:#aaa;cursor:pointer;line-height:1}
+.promo-popup-badge{display:inline-block;background:#E85A8F;color:#fff;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:4px 10px;border-radius:20px;margin-bottom:12px}
+.promo-popup-title{font-size:17px;font-weight:700;color:#222;margin:0 0 8px;line-height:1.3}
+.promo-popup-text{font-size:14px;font-weight:500;color:#666;margin:0 0 16px;line-height:1.5}
+.promo-popup-btn{display:block;width:100%;background:#E85A8F;color:#fff;text-align:center;padding:12px 20px;border-radius:50px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;border:none;cursor:pointer;transition:all .3s}
+.promo-popup-btn:hover{background:#d64a7f;transform:translateY(-2px)}
+@media(max-width:400px){.promo-popup{left:12px;right:12px;max-width:none}}
+
+/* ============ MODAL ============ */
+.modal-overlay{position:fixed;inset:0;z-index:1000;background:rgba(20,10,16,.66);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .28s}
+.modal-overlay.open{opacity:1;pointer-events:auto}
+.modal{background:#fff;border-radius:20px;max-width:640px;width:100%;max-height:88vh;overflow-y:auto;padding:38px 32px;box-shadow:0 40px 80px -20px rgba(0,0,0,.5);transform:scale(.94) translateY(10px);transition:transform .32s cubic-bezier(.2,.9,.25,1)}
+.modal-overlay.open .modal{transform:none}
+.modal .close{position:sticky;top:0;float:right;margin:-14px -6px 0 0;width:38px;height:38px;border-radius:50%;border:none;background:#FDF2F6;color:#E85A8F;font-size:22px;cursor:pointer;line-height:1}
+.modal-badge{display:inline-block;background:#E85A8F;color:#fff;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:5px 12px;border-radius:20px;margin-bottom:12px}
+.modal h3{font-size:24px;font-weight:800;color:#222;margin-bottom:18px;line-height:1.25}
+.modal p{margin-bottom:14px;font-size:16px;color:#555;line-height:1.7}
+.modal p strong{color:#222}
+.modal-end{margin-top:22px;text-align:center;padding-top:22px;border-top:1px solid #f0e6ec}
+.modal-end .q{font-size:20px;font-weight:800;color:#E85A8F;margin-bottom:16px}
+
+/* Responsive tweaks */
+@media(min-width:768px){
+  .line1{font-size:48px}.fucking{font-size:42px;padding:5px 20px}.line3{font-size:62px;border-bottom-width:6px}
+  .subheadline{font-size:26px}.book-image{max-width:320px}
+  .parts-title-row{flex-direction:row}
+}
+@media(max-width:600px){
+  .about-stats{grid-template-columns:1fr;gap:12px}
+  .about-photo{width:160px;height:160px}
+  .parts-title-row{flex-direction:column;align-items:flex-start;gap:10px}
+  .intro-cta-btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* ===== наш блок оплаты (23.12) ===== */
+.buy-wrapper{background:#fff;padding:50px 20px;scroll-margin-top:10px}
+.buy-box .guarantee-headline{margin-top:18px}
+.buy-cover{width:150px;height:auto;margin:8px auto 4px;display:block;filter:drop-shadow(0 12px 22px rgba(0,0,0,.18))}
+.buy-price{font-size:40px;font-weight:800;color:#222;margin:4px 0 2px}
+.buy-note{font-size:14px;color:#666;margin:0 0 20px}
+.pay-btns{display:flex;flex-direction:column;gap:12px;max-width:420px;margin:0 auto}
+.pay-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:62px;padding:12px 18px;border-radius:18px;text-decoration:none;font-weight:700;font-size:17px;transition:transform .15s,box-shadow .15s}
+.pay-btn small{font-weight:500;font-size:12.5px;opacity:.85}
+.pay-btn:active{transform:scale(.98)}
+.pay-btn.card{background:#E85A8F;color:#fff;box-shadow:0 10px 24px rgba(232,90,143,.35)}
+.pay-btn.pp{background:#fff;color:#222;border:2px solid #E85A8F}
+.pay-btn[hidden]{display:none}
+.pays{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:16px 0 8px}
+.pays span{display:inline-flex;align-items:center;gap:4px;height:28px;padding:0 10px;border-radius:7px;background:#fff;border:1px solid #eee;color:#1a1f71;font:800 12px/1 Poppins,system-ui,sans-serif}
 .pays .mc{color:#222;font-weight:700;font-size:11px}.pays .mc i{display:inline-block;width:13px;height:13px;border-radius:50%;background:#eb001b}.pays .mc i+i{background:#f79e1b;margin-left:-7px;mix-blend-mode:multiply}
-.pays .mir{color:#0f754e;font-style:italic}.pays .pp{color:#003087;font-style:italic;gap:0}.pays .pp b{color:#009cde}
-.safe{font-size:12px;color:var(--muted);text-align:center;line-height:1.5}
-.btn[hidden]{display:none}
-.soon{font-size:13px;color:var(--muted);text-align:center}
-.social{display:flex;gap:12px;margin-top:10px}
-.social a{width:48px;height:48px;border-radius:50%;background:var(--card);border:1px solid #3a2a40;display:flex;align-items:center;justify-content:center}
-.social a:hover{border-color:var(--pink)}
-.social svg{width:22px;height:22px;fill:var(--text)}
-footer{margin-top:14px;font-size:11px;color:#7d6c78;text-align:center}
+.pays .mir{color:#0f754e;font-style:italic}.pays .ppl{color:#003087;font-style:italic;gap:0}.pays .ppl b{color:#009cde}
+.buy-safe{font-size:13px;color:#666;line-height:1.6;margin:6px 0 0}
+.at-buy .sticky-cta{transform:translateY(120%)!important}.at-buy .promo-popup{display:none!important}
 </style>
 </head>
 <body>
-<main>
-  <img class="cover" src="cover.webp" alt="Обложка книги «Как говорить с мужчинами»" width="720" height="1140">
-  <h1>Книга «Как говорить<br>с <span>мужчинами</span>»</h1>
-  <p class="sub">Что мужчины думают, но не говорят.<br>Как общаться, чтобы он давал больше внимания, заботы и серьёзности.</p>
 
-  <!-- Ссылки на оплату: вписать в href, кнопка появится сама -->
-  <a class="btn main" id="pay-card" href="https://web.tribute.tg/p/Ap8" target="_blank" rel="noopener"><span>📖 Купить картой · $19</span><small>Visa, Mastercard, МИР — карты любой страны</small></a>
-  <a class="btn alt" id="pay-paypal" href="https://www.paypal.com/ncp/payment/9Y5P5LD27JMGS" target="_blank" rel="noopener"><span>Купить через PayPal · $19</span><small>аккаунт PayPal или карта</small></a>
-  <div class="pays" aria-label="Способы оплаты"><span>VISA</span><span class="mc"><i></i><i></i>&nbsp;mastercard</span><span class="mir">МИР</span><span class="pp">Pay<b>Pal</b></span></div>
-  <p class="safe">🔒 Безопасная оплата · книга PDF сразу после оплаты</p>
-  <p class="soon" id="soon" hidden>Продажа откроется совсем скоро 🤍</p>
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="line1">ГОВОРИТЬ С МУЖЧИНАМИ</div>
+    <div class="line2">
+      <span class="fucking">ЧЕРТОВСКИ</span>
+      <span class="line3">СЛОЖНО.</span>
+    </div>
+    <div class="subheadline">Единственный способ общаться с мужчиной так, чтобы он давал тебе больше внимания, больше усилий и настоящую готовность быть рядом</div>
+    <img src="book.webp" alt="Книга «Как говорить с мужчинами»" class="book-image">
+    <a href="#buy" class="cta-button">Начать общаться с ним по-другому →</a>
+    <div class="social-proof">
+      <span>PDF на русском · сразу после оплаты</span>
+      <span>Нам доверяют 50 000 читательниц</span>
+    </div>
+  </div>
+</section>
 
-  <nav class="social" aria-label="Соцсети">
-    <a href="https://www.instagram.com/joe_ow" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 8.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8zm5.4-9.9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
-    <a href="https://www.tiktok.com/@joe_ow7" aria-label="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .8.1V9.1a6.2 6.2 0 1 0 5.4 6.2V8.6a8 8 0 0 0 4.6 1.5V6.8a4.7 4.7 0 0 1-4.6-4.8z"/></svg></a>
-    <a href="https://www.threads.net/@joe_ow" aria-label="Threads" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.3 11.1l-.3-.1c-.2-3-1.9-4.8-4.7-4.8-1.7 0-3.1.7-4 2l1.6 1.1c.6-1 1.6-1.2 2.4-1.2 1 0 1.7.3 2.2.9.3.4.6 1 .7 1.7-.8-.1-1.7-.2-2.6-.1-2.6.1-4.3 1.7-4.2 3.8.1 1.1.6 2 1.5 2.6.8.5 1.8.8 2.9.7 1.4-.1 2.5-.6 3.3-1.6.6-.7.9-1.7 1.1-2.9.7.4 1.2 1 1.5 1.6.5 1.2.5 3.1-1 4.6-1.3 1.3-2.9 1.9-5.3 1.9-2.7 0-4.7-.9-6-2.6-1.2-1.6-1.9-3.8-1.9-6.6s.6-5 1.9-6.6c1.3-1.7 3.3-2.6 6-2.6s4.8.9 6.1 2.6c.7.8 1.1 1.9 1.4 3.1l1.9-.5c-.4-1.5-1-2.8-1.9-3.9C17.6 1.2 15.1.1 12 .1h0c-3.2 0-5.6 1.1-7.3 3.2C3.2 5.2 2.5 7.8 2.4 11v.1c.1 3.2.8 5.8 2.3 7.7 1.7 2.1 4.1 3.2 7.3 3.2h0c2.8 0 4.8-.8 6.4-2.4 2.2-2.2 2.1-4.9 1.4-6.6-.5-1.2-1.5-2.2-2.5-2.9zm-4.8 4.6c-1.2.1-2.4-.5-2.5-1.5 0-.8.6-1.7 2.4-1.8h.6c.7 0 1.3.1 1.9.2-.2 2.6-1.4 3-2.4 3.1z"/></svg></a>
-  </nav>
-  <footer>© Джо · @joe_ow</footer>
-</main>
+<!-- ===== INTRO ===== -->
+<section class="intro-wrapper">
+  <div class="intro-container">
+    <h2 class="intro-headline">Он написал «привет» через 9 дней. И тебе стало противно, как быстро ты ответила.</h2>
+    <p class="intro-text">Противно от облегчения. От того, как отпустило в груди из-за трёх букв от человека, который не удосужился написать целое предложение.</p>
+    <p class="intro-text">Ты проверяла телефон сто раз. В два часа ночи гуглила «почему мужчины остывают». И вот он вернулся — без объяснений — и почему-то это ТЫ теперь придумываешь, что ответить.</p>
+    <p class="intro-text">Ты не глупая. Ты сама даёшь подругам советы ровно про такие ситуации. Ты бы никогда не сказала им ждать мужчину, которому нужно 9 дней, чтобы прислать три буквы.</p>
+    <p class="intro-punch">Но вот ты здесь. Пишешь четвёртый черновик ответа. И проваливаешься в это по кругу.</p>
+
+    <hr class="intro-divider">
+
+    <h2 class="intro-headline-small">Я знаю, почему он имеет над тобой такую власть.</h2>
+    <p class="intro-text">Не потому что я это изучал.</p>
+    <p class="intro-reveal">А потому что я сам был таким.</p>
+    <p class="intro-text">Я был тем, кто писал «привет» после недели молчания. Кто говорил «давай скоро увидимся» и не строил планов. Кто давал ровно столько внимания, чтобы удержать интерес, но никогда столько, чтобы ты почувствовала себя спокойно.</p>
+    <p class="intro-text">Я не был растерян. Я не «боялся своих чувств».</p>
+    <p class="intro-punch">Я продолжал так делать, потому что это работало.</p>
+    <p class="intro-text">А потом я встретил женщину, которая не стала подыгрывать. Когда я замолкал, она не бежала следом. Не писала второе сообщение. Не паниковала.</p>
+    <p class="intro-text">Я не мог перестать о ней думать. И потратил шесть лет, чтобы понять почему.</p>
+
+    <hr class="intro-divider">
+
+    <h2 class="intro-headline-small">1000 мужчин рассказали мне то, что <em>никогда</em> не скажут тебе.</h2>
+    <p class="intro-text">Я сидел напротив них и слышал, что именно у них в голове. Почему они отдаляются. Почему возвращаются. Что заставляет их выбрать одну женщину и исчезнуть от другой.</p>
+    <p class="intro-text">Я провёл через эти самые ситуации больше 50 000 женщин — те самые, в которых ты сейчас.</p>
+    <p class="intro-punch">И нашёл то, что изменило всё:</p>
+
+    <hr class="intro-divider">
+
+    <h2 class="intro-headline">Схемы всегда одни и те же. <em>Каждый раз.</em></h2>
+    <p class="intro-text">Каждая женщина думает, что её случай особенный. Что её мужчина сложнее.</p>
+    <p class="intro-punch">Нет. И случай не особенный.</p>
+    <p class="intro-text">Психология под всем этим всегда одна. Стоит один раз увидеть схему — и развидеть уже невозможно. И растерянность просто… уходит.</p>
+
+    <hr class="intro-divider">
+
+    <h2 class="intro-headline">Дело было не в том, что ты сказала.</h2>
+    <p class="intro-text">Не в том, что ответила слишком быстро. Не в том, что была «слишком доступна». Не в том, что недостаточно держала лицо.</p>
+    <p class="intro-text">Исход был предрешён ещё до того, как ты отправила то сообщение, над которым мучилась.</p>
+    <p class="intro-punch">Ты никогда не была проблемой. Ты просто не видела, что на самом деле происходит.</p>
+
+    <hr class="intro-divider">
+
+    <h2 class="intro-headline-small">Три вещи, которые изменятся, когда ты это прочитаешь.</h2>
+    <div class="intro-benefits">
+      <div class="intro-benefit">
+        <p class="intro-benefit-label">Первое: ты перестаёшь проверять телефон.</p>
+        <p class="intro-benefit-text">Не силой воли — а потому что тревоги, которая заставляла проверять, больше нет. Когда ты понимаешь, что на самом деле означает его молчание, зацикливаться становится не на чем.</p>
+      </div>
+      <div class="intro-benefit">
+        <p class="intro-benefit-label">Второе: ты знаешь, что сказать.</p>
+        <p class="intro-benefit-text">За 30 секунд вместо часа терзаний. Ты начинаешь понимать, что твои слова сообщают под текстом — что притягивает его ближе, а что отталкивает.</p>
+      </div>
+      <div class="intro-benefit">
+        <p class="intro-benefit-label">Третье: ты перестаёшь терять месяцы.</p>
+        <p class="intro-benefit-text">Ты увидишь это уже на первой неделе. Иногда с первого разговора. И уйдёшь с чистой совестью — без бесконечных «а что, если бы».</p>
+      </div>
+    </div>
+
+    <div class="intro-close">
+      <h2 class="intro-close-headline">Ты никогда не была плоха в этом.<br>Тебе просто не хватало информации.</h2>
+      <p class="intro-close-text">Шесть лет я делал ту работу, на которую у тебя нет времени. Психология. Схемы. Тысячи разговоров с мужчинами, которые сказали мне то, что вслух тебе не скажут.</p>
+      <p class="intro-close-text">Я собрал всё в одну книгу. Ясно. Просто. Конкретно.</p>
+      <div class="intro-book-showcase">
+        <img src="book.webp" alt="Книга" class="intro-book-img">
+        <ul class="intro-value-list">
+          <li class="intro-value-item"><span class="intro-value-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span><p class="intro-value-text"><strong>Психология без прикрас:</strong> почему его непостоянство привязывает сильнее, а не слабее — и единственный сдвиг, который разрывает цикл</p></li>
+          <li class="intro-value-item"><span class="intro-value-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span><p class="intro-value-text"><strong>Дословные ответы:</strong> что именно писать, когда он остыл, отменил, кормит крохами или всплыл после исчезновения</p></li>
+          <li class="intro-value-item"><span class="intro-value-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></span><p class="intro-value-text"><strong>Ранние тревожные сигналы:</strong> как уже на первой неделе понять, серьёзен ли он — чтобы не терять месяцы на тех, кто и не собирался приходить</p></li>
+        </ul>
+      </div>
+      <p class="intro-close-text"><strong>Я уже сделал всю работу. Позволь просто передать её тебе.</strong></p>
+      <a href="#buy" class="intro-cta-btn">Забрать книгу →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARTS ===== -->
+<section class="parts-wrapper">
+  <div class="parts-inner">
+    <h2 class="parts-headline">Что внутри</h2>
+
+    <div class="parts-card">
+      <div class="parts-label">ЧАСТЬ №1:</div>
+      <div class="parts-box">
+        <div class="parts-title-row">
+          <svg class="parts-icon" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg"><circle cx="26" cy="26" r="24" fill="#FFF0F5"/><path d="M26 12C20 12 16 17 16 23C16 31 26 40 26 40C26 40 36 31 36 23C36 17 32 12 26 12Z" fill="#E85A8F"/><circle cx="26" cy="22" r="4" fill="#fff"/></svg>
+          <h3 class="parts-title">Почему ты не можешь перестать о нём думать</h3>
+        </div>
+        <p class="parts-description"><strong>3 главы</strong> о психологии влечения — и о том, почему его «то горячо, то холодно» так тяжело стряхнуть.</p>
+        <a href="#buy" class="parts-cta">Забрать книгу →</a>
+        <div class="parts-preview">
+          <div class="parts-preview-label">Ты узнаешь:</div>
+          <ul class="parts-bullets">
+            <li><span class="parts-bullet-dot"></span><span><strong>Почему его непостоянство привязывает тебя СИЛЬНЕЕ</strong>, а не слабее — и точный механизм мозга, который держит тебя на крючке</span></li>
+            <li><span class="parts-bullet-dot"></span><span><strong>Почему ты привязана не к нему</strong> — а к циклу ожидания, отсутствия и облегчения</span></li>
+            <li><span class="parts-bullet-dot"></span><span><strong>Одно правило, которое мгновенно останавливает погоню</strong> — ещё до того, как ты скажешь ему хоть слово</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="parts-card">
+      <div class="parts-label">ЧАСТЬ №2:</div>
+      <div class="parts-box">
+        <div class="parts-title-row">
+          <svg class="parts-icon" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg"><circle cx="26" cy="26" r="24" fill="#FFF0F5"/><rect x="14" y="16" width="24" height="18" rx="4" fill="#E85A8F"/><path d="M14 22L26 30L38 22" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3 class="parts-title">Для чего на самом деле нужен разговор</h3>
+        </div>
+        <p class="parts-description"><strong>3 главы</strong>, которые разбирают на части всё, чему тебя учили о «коммуникации» в отношениях.</p>
+        <a href="#buy" class="parts-cta">Забрать книгу →</a>
+        <div class="parts-preview">
+          <div class="parts-preview-label">Ты узнаешь:</div>
+          <ul class="parts-bullets">
+            <li><span class="parts-bullet-dot"></span><span><strong>Почему «сказать правильную вещь» никогда не работало</strong> — и что на самом деле создаёт движение вперёд</span></li>
+            <li><span class="parts-bullet-dot"></span><span><strong>Разница между тем, чтобы создавать связь и сдавать свою позицию</strong> (звучит одинаково — энергия под этим разная)</span></li>
+            <li><span class="parts-bullet-dot"></span><span><strong>Когда твои слова притягивают его, а когда отталкивают</strong> — и как понять это до того, как нажмёшь «отправить»</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="parts-card">
+      <div class="parts-label">ЧАСТЬ №3:</div>
+      <div class="parts-box">
+        <div class="parts-title-row">
+          <svg class="parts-icon" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg"><circle cx="26" cy="26" r="24" fill="#FFF0F5"/><circle cx="26" cy="26" r="12" fill="#E85A8F"/><circle cx="26" cy="26" r="4" fill="#fff"/><circle cx="26" cy="10" r="3" fill="#E85A8F"/><circle cx="26" cy="42" r="3" fill="#E85A8F"/><circle cx="10" cy="26" r="3" fill="#E85A8F"/><circle cx="42" cy="26" r="3" fill="#E85A8F"/></svg>
+          <h3 class="parts-title">Начало отношений, которое быстро всё расставляет</h3>
+        </div>
+        <p class="parts-description"><strong>Практичные схемы</strong> для первых разговоров, первых свиданий и сообщений, которые показывают, с кем ты имеешь дело — пока ты ещё не увязла.</p>
+        <a href="#buy" class="parts-cta">Забрать книгу →</a>
+        <div class="parts-preview">
+          <div class="parts-preview-label">Ты узнаешь:</div>
+          <ul class="parts-bullets">
+            <li><span class="parts-bullet-dot"></span><span><strong>Как понять, серьёзен ли он</strong> ещё до того, как ты вложилась эмоционально</span></li>
+            <li><span class="parts-bullet-dot"></span><span><strong>Разница между интересом и доступностью</strong> — и почему химия ничего не значит без готовности</span></li>
+            <li><span class="parts-bullet-dot"></span><span><strong>Как отвечать так, чтобы его усилия стало невозможно не заметить</strong> (а его отсутствие — невозможно игнорировать)</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="parts-card">
+      <div class="parts-label">ЧАСТЬ №4:</div>
+      <div class="parts-box">
+        <div class="parts-title-row">
+          <svg class="parts-icon" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg"><circle cx="26" cy="26" r="24" fill="#FFF0F5"/><rect x="16" y="12" width="20" height="28" rx="3" fill="#E85A8F"/><line x1="21" y1="20" x2="31" y2="20" stroke="#fff" stroke-width="2" stroke-linecap="round"/><line x1="21" y1="26" x2="31" y2="26" stroke="#fff" stroke-width="2" stroke-linecap="round"/><line x1="21" y1="32" x2="28" y2="32" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+          <h3 class="parts-title">Готовые ответы</h3>
+        </div>
+        <p class="parts-description"><strong>Дословные ответы</strong> для тех ситуаций, из-за которых ты не спишь в два часа ночи.</p>
+        <a href="#buy" class="parts-cta">Забрать книгу →</a>
+        <div class="parts-preview">
+          <div class="parts-preview-label">Ты узнаешь:</div>
+          <ul class="parts-bullets">
+            <li><span class="parts-bullet-dot"></span><span><strong>Что писать, когда он отменяет в последний момент</strong> (без вида отчаяния или обиды)</span></li>
+            <li><span class="parts-bullet-dot"></span><span><strong>Что писать, когда он внезапно остыл</strong> после того, как всё шло хорошо</span></li>
+            <li><span class="parts-bullet-dot"></span><span><strong>Что писать, когда он кормит крохами внимания</strong>, пишет поздно ночью или хочет постоянной переписки без единого плана</span></li>
+            <li><span class="parts-bullet-dot"></span><span><strong>Что писать, когда пора уйти</strong> — и действительно это сделать</span></li>
+          </ul>
+          <div class="parts-bonus"><strong>А ещё:</strong> что ты почувствуешь после «правильного» сообщения (тревога, вина, желание всё исправить) — и что именно делать вместо того, чтобы через пять минут всё разрушить.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testi-wrapper">
+  <div class="testi-header">
+    <div class="testi-label">Реальные результаты</div>
+    <h2 class="testi-headline">50 000+ женщин не могут ошибаться</h2>
+    <p class="testi-subhead">Вот что читательницы говорят о книге</p>
+  </div>
+  <div class="testi-track-container">
+    <div class="testi-track" id="testiTrack"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about-wrapper">
+  <div class="about-inner">
+    <div class="about-label">Об авторе</div>
+    <h2 class="about-headline">Я сам был <span>точно таким же, как он.</span></h2>
+    <div class="about-content">
+      <div class="about-photo-area"><img src="joao.webp" alt="Жоао" class="about-photo"></div>
+      <div class="about-text">
+        <p>Шесть лет назад я был тем самым мужчиной, о котором тебя предупреждали подруги.</p>
+        <p>Я был то горячим, то холодным. Держал женщин в подвешенном состоянии. Говорил «давай скоро увидимся» и никогда не доводил до дела. Мне нравилось внимание — без готовности к отношениям. Я был эмоционально недоступен и совершенно не осознавал, какой вред причиняю.</p>
+        <p>А потом я встретил женщину, которая изменила всё.</p>
+        <p>Она не бегала за мной. Не писала по два сообщения подряд. Не спрашивала «кто мы друг другу» и не пыталась «всё выяснить» в долгих разговорах. Она не делала ничего из того, к чему я привык.</p>
+        <p><strong>Она делала меньше. И это сводило меня с ума.</strong></p>
+        <p>Впервые в жизни это я проверял телефон. Это я всё передумывал. Это я гадал, не теряет ли она интерес. Всё перевернулось, и я понятия не имел, как она это сделала.</p>
+      </div>
+      <div class="about-highlight"><p>Эта одержимость увела меня в шестилетнее погружение в психологию влечения, привязанности и общения между мужчинами и женщинами. Мне нужно было понять, что знала она и не знал я.</p></div>
+      <div class="about-text">
+        <p>То, что я нашёл, изменило мою жизнь. И последние шесть лет я учу этому женщин.</p>
+        <p>Я работал один на один с более чем 50 000 женщин. Опросил более 100 000. Я слышал каждую историю, каждую ситуацию, каждое «но мой-то мужчина другой». Я видел, как одни и те же схемы разыгрываются тысячи раз. И видел, как женщины за считанные недели переходят от растерянности и тревоги к спокойствию и ясности.</p>
+      </div>
+      <div class="about-stats">
+        <div class="about-stat"><div class="about-stat-number">50K+</div><div class="about-stat-label">женщин на коучинге</div></div>
+        <div class="about-stat"><div class="about-stat-number">100K+</div><div class="about-stat-label">женщин опрошено</div></div>
+        <div class="about-stat"><div class="about-stat-number">6</div><div class="about-stat-label">лет практики</div></div>
+      </div>
+      <div class="about-text">
+        <p>Вот почему я думаю, что могу помочь тебе так, как не смогут другие:</p>
+        <p><strong>Я не гадаю, что думают мужчины. Я знаю.</strong> Потому что я был одним из них. Я играл в эти игры. Я слал смешанные сигналы. Я точно знаю, что у него в голове, когда он отвечает через 8 часов, когда говорит, что «не готов к серьёзному», когда отдаляется ровно в тот момент, когда стало близко.</p>
+        <p>Я не буду говорить тебе то, что ты хочешь услышать. Я скажу, что происходит на самом деле. И, что важнее, покажу, что с этим делать.</p>
+        <p>Эта книга не про манипуляции. Не про игры и не про то, чтобы притворяться кем-то другим. Она про то, чтобы понять, как мужчины действительно думают — и перестать тратить время на не тех, чтобы наконец сойтись с тем самым.</p>
+      </div>
+      <div class="about-books">
+        <div class="about-book-badge"><svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>Бестселлер: «Внутри его головы»</div>
+        <div class="about-book-badge"><svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>Бестселлер: «Секреты мужского ума»</div>
+      </div>
+      <div class="about-signature">
+        <p class="about-signature-text">Увидимся на той стороне,</p>
+        <p class="about-signature-name">Жоао</p>
+        <p class="about-signature-title">Остин, Техас</p>
+      </div>
+      <div class="about-cta">
+        <p class="about-cta-quote">«Ты достаточно долго гадала, что он думает. Пора наконец знать.»</p>
+        <a href="#buy" class="about-cta-btn">Забрать книгу →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GUARANTEE ===== -->
+<section class="buy-wrapper" id="buy">
+  <div class="guarantee-inner">
+    <div class="guarantee-box buy-box">
+      <div class="guarantee-badge">Забрать книгу</div>
+      <h2 class="guarantee-headline">«Как говорить с мужчинами»</h2>
+      <img class="buy-cover" src="book.webp" alt="Книга «Как говорить с мужчинами»" width="640" height="1013" loading="lazy">
+      <div class="buy-price">$19</div>
+      <p class="buy-note">Электронная книга PDF на русском · читать с телефона, планшета или компьютера</p>
+      <div class="pay-btns">
+        <a class="pay-btn card" id="pay-card" href="https://web.tribute.tg/p/Ap8" target="_blank" rel="noopener">📖 Купить картой · $19<small>Visa, Mastercard, МИР — карты любой страны</small></a>
+        <a class="pay-btn pp" id="pay-paypal" href="https://www.paypal.com/ncp/payment/9Y5P5LD27JMGS" target="_blank" rel="noopener">Купить через PayPal · $19<small>аккаунт PayPal или карта</small></a>
+      </div>
+      <div class="pays" aria-label="Способы оплаты"><span>VISA</span><span class="mc"><i></i><i></i>&nbsp;mastercard</span><span class="mir">МИР</span><span class="ppl">Pay<b>Pal</b></span></div>
+      <p class="buy-safe">🔒 Безопасная оплата через Tribute или PayPal<br>Картой — книга придёт в Telegram сразу после оплаты.<br>PayPal — после оплаты откроется страница скачивания PDF.</p>
+      <button class="guarantee-btn-outline" data-open-modal>Сначала прочитать бесплатную главу →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq-wrapper">
+  <div class="faq-inner">
+    <div class="faq-label">Вопросы?</div>
+    <h2 class="faq-headline">Частые вопросы</h2>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <h4>Важные оговорки</h4>
+    <p><strong>Результаты индивидуальны:</strong> отзывы и примеры в материалах — исключительные результаты. Они не гарантируют, что кто-либо достигнет таких же или похожих результатов.</p>
+    <p><strong>Не профессиональная консультация:</strong> информация в книге носит общий информационный и образовательный характер и не является психологической, терапевтической, медицинской или юридической помощью.</p>
+    <p><strong>Без гарантии результата:</strong> успех в отношениях и личном развитии зависит от многих факторов, включая индивидуальные усилия и обстоятельства вне нашего контроля.</p>
+    <p><strong>Не замена профессиональной помощи:</strong> программа не заменяет услуги специалистов по ментальному здоровью, терапию или лечение. При серьёзных трудностях обратись к квалифицированным специалистам.</p>
+    <p><strong>Вопросы по оплате и доступу:</strong> пиши в директ <a href="https://www.instagram.com/joe_ow" target="_blank" rel="noopener">@joe_ow</a>.</p>
+    <p style="margin-top:18px;opacity:.7">Покупая или используя «Как говорить с мужчинами», ты подтверждаешь, что прочитала, поняла и принимаешь эти условия.</p>
+  </div>
+</footer>
+
+<!-- ===== STICKY CTA ===== -->
+<div class="sticky-cta" id="stickyCta"><a href="#buy">Забрать книгу →</a></div>
+
+<!-- ===== PROMO POPUP ===== -->
+<div class="promo-popup" id="promoPopup">
+  <button class="promo-popup-close" onclick="closePromoPopup()">&times;</button>
+  <div class="promo-popup-badge">Бесплатный фрагмент</div>
+  <p class="promo-popup-title">Сомневаешься, для тебя ли эта книга?</p>
+  <p class="promo-popup-text">Прочитай главу бесплатно. Без email. Посмотри, что именно ты получишь.</p>
+  <button class="promo-popup-btn" data-open-modal>Читать бесплатную главу →</button>
+</div>
+
+<!-- ===== MODAL ===== -->
+<div class="modal-overlay" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Бесплатная глава">
+    <button class="close" data-close-modal aria-label="Закрыть">×</button>
+    <div class="modal-badge">Бесплатный фрагмент</div>
+    <h3>Глава 12: Сообщения, которые быстро раскрывают его</h3>
+    <p>Есть кое-что, что я понял примерно на третий год коучинга, и это полностью изменило то, как я помогаю женщинам. Я почти не стал этим делиться — честно, это казалось слишком простым. Слишком лёгким. Ну не может же что-то настолько маленькое реально работать.</p>
+    <p>Но работает. Каждый раз.</p>
+    <p>Большинство женщин тратят недели, иногда месяцы, пытаясь понять, серьёзен ли мужчина. Разбирают его сообщения. Обсуждают с подругами, что он имел в виду. В час ночи гуглят «признаки того, что он теряет интерес». А всё это время есть способ выяснить всё за 48 часов. Иногда быстрее.</p>
+    <p>Не через большой разговор. Не через вопрос «кто мы друг другу». Просто поменяв несколько сообщений.</p>
+    <p><strong>Прямо сейчас тем, как ты ему пишешь, ты делаешь его работу за него.</strong> Ты несёшь на себе весь эмоциональный вес разговора. Заполняешь паузы, которые должен заполнять он. Ты никогда не видела, что он делает, когда ты останавливаешься. А именно это и есть та информация, которая тебе нужна.</p>
+    <p><strong>Мужчина, который постоянно пишет, но никогда не строит планов</strong></p>
+    <p>Ты точно знаешь, о ком речь. Вы списались три недели назад, и с тех пор общаетесь каждый день. Разговор льётся. Он быстро отвечает. Кажется, что что-то складывается. Но видела ты его ровно один раз. Или ни разу. И каждый раз, когда дело будто идёт к реальной встрече — тема меняется, и ничего не назначается.</p>
+    <div class="modal-end">
+      <div class="q">Читать дальше?</div>
+      <a href="#buy" class="guarantee-cta-btn">Забрать полную книгу →</a>
+    </div>
+  </div>
+</div>
+
 <script>
-// кнопки без ссылки скрываются; если нет ни одной — показываем «скоро»
-var any=false;
-['pay-card','pay-paypal'].forEach(function(id){var a=document.getElementById(id);
-  if(!a.getAttribute('href')){a.hidden=true}else{any=true}});
-if(!any)document.getElementById('soon').hidden=false;
+/* ---------- testimonials ---------- */
+var reviews=[
+ {i:"МФ",c:"green",n:"Мирослава Ферия",l:"Мексика",t:"Обожаю эту книгу",b:"Я встречалась с мужчиной, который не хотел отношений. Теперь понимаю, что это была не моя вина, вижу все сигналы и наконец получаю удовольствие от свиданий. Спасибо огромное!",s:"Проверено на Trustpilot",st:1},
+ {i:"К",c:"orange",n:"Каталина",l:"Болгария",t:"Мне очень понравилось",b:"Особенно разборы случаев и примеры сообщений. Отличное дополнение ко всему остальному! И контент твой люблю, Жоао, продолжай.",s:"Проверено на Trustpilot",st:1},
+ {i:"А",c:"",n:"Адора Риестра",l:"Мексика",t:"Книга меняет правила",b:"Так откровенно и честно написано, даёт много поводов задуматься о свиданиях. Меняет и подход к мужчинам, и то, как ты чувствуешь себя. Переломный момент для женщин.",s:"Проверено на Trustpilot",st:1},
+ {i:"А",c:"purple",n:"Анджела",l:"США",t:"Идеально и очень полезно",b:"Жоао не просто даёт примеры сообщений — он напоминает, что выбираем именно мы. Это придаёт сил. Отличная книга, рекомендую всем!",s:"Проверено на Trustpilot",st:1},
+ {i:"А",c:"blue",n:"Алекс",l:"США",t:"Книга потрясающая",b:"Многое поняла про уязвимость и про то, как мужчинам непросто открываться так, как женщинам. Это научило меня, что мужчины и женщины разные.",s:"Проверено на Trustpilot",st:1},
+ {i:"Л",c:"",n:"Лири",l:"США",t:"Одна из любимых",b:"Жоао, ты чёртов гений! Книга затянула. Столько моментов «ага!». Я чувствую себя увереннее и спокойнее в общении с мужчинами и на свиданиях!",s:"Проверено на Trustpilot",st:1},
+ {i:"❤",c:"",n:"Аноним",l:"Личное сообщение",t:"«Не могу тебя отблагодарить»",b:"Я использовала открытый вопрос, который ты дал, и он тут же перестал быть сухим. Сейчас я у него дома, печём печенье 😍 Не могу тебя отблагодарить.",s:"Личное сообщение",dm:1},
+ {i:"А",c:"purple",n:"Анна, 26",l:"США",t:"«Мощный психологический инструмент»",b:"Я только на середине книги, а уже исписала 3/4 блокнота. Ты дал такой инструмент, что я сама в шоке 😭❤️ Теперь многое стало легко и ясно понимать.",s:"Личное сообщение",dm:1},
+ {i:"АС",c:"green",n:"Алисса Сантос",l:"30, Колорадо",t:"«Примеры переписки в 9 главе»",b:"Пока читаю с удовольствием. Сначала шло медленно, но с 7 главы стало по-настоящему круто. Особенно люблю примеры переписки в 9 главе.",s:"Письмо",em:1},
+ {i:"КР",c:"orange",n:"Кристелла",l:"Письмо Жоао",t:"«Обязательно к прочтению»",b:"Прочитала всю книгу в первый же день — открывает глаза. Многое из этого я делала, но теперь ошибок не повторю. Читать всем женщинам.",s:"Письмо",em:1},
+ {i:"ЛД",c:"",n:"Лиридона Джашари",l:"Письмо Жоао",t:"«Слов недостаточно»",b:"Слов недостаточно, чтобы передать, насколько книга мощная и честная. Мышление сдвинулось с первого прочтения. Обе книги Жоао навсегда изменят мир свиданий для нас.",s:"Письмо",em:1},
+ {i:"КС",c:"blue",n:"Кристина Санчес",l:"Письмо Жоао",t:"«Я контролирую ситуацию»",b:"Попробовала многое из того, что ты советуешь, и чувствую, что владею ситуацией. Он перестал сопротивляться и сам находит на меня время. Теперь он говорит о следующей встрече.",s:"Письмо",em:1},
+ {i:"ИК",c:"",n:"Иордан Камелия",l:"Италия",t:"Класс!",b:"Книга крутая! Очень рада, что купила. Однозначно рекомендую! Спасибо 🌻",s:"Trustpilot · Внутри его головы",st:1},
+ {i:"АП",c:"green",n:"Анджела Поэлс",l:"Нидерланды",t:"Одна из любимых",b:"Книга полностью захватила, не могла оторваться. Столько моментов озарения. Ты дал такой мощный инструмент — простой и понятный. Спасибо, Жоао!",s:"Trustpilot · Внутри его головы",st:1},
+ {i:"ДТ",c:"purple",n:"Дениз Туркистан",l:"Бельгия",t:"Шедевр!",b:"Всё, что описал Жоао, случилось: бомбардировка любовью, игнор, возвращение. Когда я поняла это — всё стало ясно. Даже мой терапевт назвал это шедевром.",s:"Trustpilot · Внутри его головы",st:1},
+ {i:"КА",c:"",n:"Кэт",l:"Польша",t:"Отличный путеводитель",b:"Простыми словами объясняет, как думают мужчины. Для меня после долгих отношений — идеальное введение в современные свидания.",s:"Trustpilot · Внутри его головы",st:1},
+ {i:"СС",c:"green",n:"Стефания Соколович",l:"Македония",t:"Шедевр",b:"Психологический шедевр, превзошедший все ожидания. Помог увидеть схемы, которые я неосознанно повторяла. Эта книга изменила то, как я думаю.",s:"Trustpilot · Внутри его головы",st:1},
+ {i:"💬",c:"blue",n:"Аноним",l:"Личное сообщение",t:"«Уже сносит крышу»",b:"Только купила книгу, я на 6 главе, и это уже взрыв мозга. Огромное спасибо.",s:"Личное сообщение",dm:1}
+];
+function starSvg(){return '<svg class="testi-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>';}
+function srcSvg(r){ if(r.dm) return '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>'; if(r.em) return '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>'; return '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>'; }
+function card(r){
+  var cls='testi-card'+(r.dm?' dm-style':'')+(r.em?' email-style':'');
+  var stars=r.st?('<div class="testi-stars">'+starSvg().repeat(5)+'</div>'):'';
+  return '<div class="'+cls+'"><div class="testi-card-header"><div class="testi-avatar '+r.c+'">'+r.i+'</div><div class="testi-info"><p class="testi-name">'+r.n+'</p><p class="testi-location">'+r.l+'</p></div></div>'+stars+'<p class="testi-title">'+r.t+'</p><p class="testi-text">'+r.b+'</p><div class="testi-source">'+srcSvg(r)+r.s+'</div></div>';
+}
+var cardsHtml=reviews.map(card).join('');
+document.getElementById('testiTrack').innerHTML=cardsHtml+cardsHtml; // duplicate for seamless loop
+
+/* drag + auto-scroll (from source) */
+(function(){
+  var track=document.getElementById('testiTrack');
+  var container=track.parentElement;
+  var position=0,speed=0.5,isAuto=true,isDrag=false,startX=0,dragStart=0,half=0;
+  function calc(){half=track.scrollWidth/2;}
+  function loop(){
+    if(isAuto&&!isDrag){position-=speed;if(Math.abs(position)>=half)position=0;}
+    track.style.transform='translateX('+position+'px)';
+    requestAnimationFrame(loop);
+  }
+  function sd(x){isDrag=true;isAuto=false;startX=x;dragStart=position;container.style.cursor='grabbing';}
+  function od(x){if(!isDrag)return;position=dragStart+(x-startX);if(position>0)position=-half+position;else if(Math.abs(position)>=half)position+=half;}
+  function ed(){if(!isDrag)return;isDrag=false;container.style.cursor='grab';setTimeout(function(){if(!isDrag)isAuto=true;},50);}
+  container.addEventListener('mousedown',function(e){e.preventDefault();sd(e.clientX);});
+  document.addEventListener('mousemove',function(e){od(e.clientX);});
+  document.addEventListener('mouseup',ed);
+  container.addEventListener('touchstart',function(e){sd(e.touches[0].clientX);},{passive:true});
+  container.addEventListener('touchmove',function(e){od(e.touches[0].clientX);},{passive:true});
+  container.addEventListener('touchend',ed,{passive:true});
+  container.addEventListener('mouseenter',function(){if(!isDrag)isAuto=false;});
+  container.addEventListener('mouseleave',function(){if(!isDrag)isAuto=true;});
+  track.addEventListener('dragstart',function(e){e.preventDefault();});
+  calc();window.addEventListener('resize',calc);loop();
+})();
+
+/* ---------- FAQ ---------- */
+var faqs=[
+ {q:"Эта книга про манипуляции мужчинами?",a:["Нет. Манипуляция — это заставить человека действовать против своих интересов. Здесь всё наоборот.","Книга помогает <strong>видеть мужчин ясно</strong>, чтобы ты перестала вкладываться не в тех. Это не трюки. Это умение распознать, когда кто-то тратит твоё время, пока ты ещё не увязла."]},
+ {q:"А сообщения не будут ощущаться странными?",a:["Честно? Поначалу да. Я говорю об этом в книге.","Они покажутся слишком короткими, слишком прямыми, может даже холодными. В этом дискомфорте и суть — значит, ты делаешь не то, что держало тебя в тупике. Но это не скрипты слово в слово: я объясняю логику за каждым, чтобы ты сделала его своим."]},
+ {q:"А если моей ситуации нет в книге?",a:["Я работал с 50 000 женщин. Ситуации меняются. Схемы — нет.","Книга не просто даёт реплики. Она учит, <strong>почему</strong> одни ответы работают, а другие бьют по тебе же. Поняв это, ты справишься с чем угодно — даже с тем, что я не смог бы предугадать."]},
+ {q:"Я уже в отношениях. Это для меня?",a:["Да. Многие читательницы замужем или в долгих отношениях.","Если ты отдаёшь больше, чем получаешь; управляешь его эмоциями, пока твои игнорируют; ходишь на цыпочках ради мира — то, что в книге, поможет. Длительность отношений не меняет того, как мужчины реагируют на эти схемы."]},
+ {q:"Почему я должна слушать советы о свиданиях от мужчины?",a:["Потому что я был тем самым, кого ты пытаешься разгадать.","Я был то горячим, то холодным. Кормил крохами внимания. Говорил «не готов к серьёзному», будучи полностью готов — к правильной женщине. Я знаю, что у него в голове, потому что прожил это. Я не гадаю и не теоретизирую — говорю из первых рук."]},
+ {q:"Когда я получу книгу?",a:["Сразу после оплаты. Картой (Tribute) — PDF придёт в Telegram. Через PayPal — откроется страница, где PDF скачивается одной кнопкой.","Читать можно с телефона, планшета или компьютера."]},
+ {q:"Через сколько я увижу разницу?",a:["Некоторые женщины пишут мне в тот же день: «Отправила то сообщение — и он позвонил через час». У других дольше, потому что сдвиг сначала внутренний.","Но понимание приходит сразу. Ты прочитаешь что-то в первой главе и подумаешь: «Боже, вот же оно, ровно так всё и было». Одна эта ясность меняет то, как ты держишься."]},
+ {q:"Оплата безопасна?",a:["Да. Картой ты платишь через Tribute, а через PayPal — на стороне PayPal. Данные карты мы не видим и не храним."]},
+ {q:"Я читала другие книги о свиданиях. Чем эта отличается?",a:["Большинство советов твердят: делай больше. Общайся больше. Будь уязвимее. Старайся сильнее.","Эта книга — про то, чтобы делать меньше. Говорить меньше. Меньше бежать следом. И смотреть, что он делает, когда ты перестаёшь всё упрощать за него. Вот где ты наконец получишь ответ."]},
+ {q:"У меня вопрос по заказу.",a:["Напиши в директ <a href=\"https://www.instagram.com/joe_ow\" target=\"_blank\" rel=\"noopener\">@joe_ow</a> — ответим."]}
+];
+var chev='<span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>';
+document.getElementById('faqList').innerHTML=faqs.map(function(f){
+  return '<div class="faq-item"><button class="faq-question"><span class="faq-question-text">'+f.q+'</span>'+chev+'</button><div class="faq-answer"><div class="faq-answer-inner">'+f.a.map(function(p){return '<p>'+p+'</p>';}).join('')+'</div></div></div>';
+}).join('');
+document.querySelectorAll('.faq-question').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var item=btn.parentElement;
+    document.querySelectorAll('.faq-item').forEach(function(o){if(o!==item)o.classList.remove('active');});
+    item.classList.toggle('active');
+  });
+});
+
+/* ---------- modal ---------- */
+var modal=document.getElementById('modal');
+function openModal(){modal.classList.add('open');document.body.style.overflow='hidden';}
+function closeModal(){modal.classList.remove('open');document.body.style.overflow='';}
+document.querySelectorAll('[data-open-modal]').forEach(function(b){b.addEventListener('click',openModal);});
+document.querySelectorAll('[data-close-modal]').forEach(function(b){b.addEventListener('click',closeModal);});
+modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+/* ---------- sticky CTA ---------- */
+var sticky=document.getElementById('stickyCta');
+var hero=document.querySelector('.hero');
+new IntersectionObserver(function(es){sticky.classList.toggle('show',!es[0].isIntersecting);},{threshold:0}).observe(hero);
+
+/* ---------- promo popup timer (from source) ---------- */
+(function(){
+  var pop=document.getElementById('promoPopup'),manual=false;
+  function show(){if(manual)return;pop.classList.add('show');setTimeout(function(){pop.classList.remove('show');next();},8000);}
+  function next(){if(manual)return;setTimeout(show,Math.floor(Math.random()*30000)+30000);}
+  window.closePromoPopup=function(){manual=true;pop.classList.remove('show');};
+  setTimeout(show,8000);
+})();
 </script>
 <script>
+// ссылки «Забрать книгу» внутри модалки/попапа: закрыть окно и прокрутить к оплате
+document.querySelectorAll('a[href="#buy"]').forEach(function(a){a.addEventListener('click',function(){
+  var m=document.getElementById('modal');if(m&&m.classList.contains('open')){m.classList.remove('open');document.body.style.overflow='';}
+  var p=document.getElementById('promoPopup');if(p)p.classList.remove('show');});});
+// у блока оплаты прячем нижнюю плашку и всплывашку, чтобы не закрывали кнопки
+new IntersectionObserver(function(es){document.body.classList.toggle('at-buy',es[0].isIntersecting);},{threshold:0.15}).observe(document.getElementById('buy'));
 // метрика: просмотр и нажатия -> book.trafikator.com/t (без личных данных)
 (function(){var v;try{v=localStorage.jk_v||(localStorage.jk_v=Math.random().toString(36).slice(2,12))}catch(e){v=''}
 var s=(new URLSearchParams(location.search)).get('s')||'';
