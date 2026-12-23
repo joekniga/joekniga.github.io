@@ -29,7 +29,13 @@ h1 span{color:var(--pink2)}
 .btn.main:hover{filter:brightness(1.06)}
 .btn.alt{background:var(--card);color:var(--text);border:1px solid #3a2a40}
 .btn.alt:hover{border-color:var(--pink)}
-.btn small{display:block;font-weight:500;font-size:12px;opacity:.75;margin-top:2px}
+.btn{flex-direction:column;gap:2px}
+.btn small{display:block;font-weight:500;font-size:12px;opacity:.78;margin-top:1px}
+.pays{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:2px}
+.pays span{display:inline-flex;align-items:center;gap:4px;height:26px;padding:0 9px;border-radius:7px;background:#fff;color:#1a1f71;font:800 12px/1 Montserrat,system-ui,sans-serif;letter-spacing:.2px}
+.pays .mc{color:#222;font-weight:700;font-size:11px}.pays .mc i{display:inline-block;width:13px;height:13px;border-radius:50%;background:#eb001b}.pays .mc i+i{background:#f79e1b;margin-left:-7px;mix-blend-mode:multiply}
+.pays .mir{color:#0f754e;font-style:italic}.pays .pp{color:#003087;font-style:italic;gap:0}.pays .pp b{color:#009cde}
+.safe{font-size:12px;color:var(--muted);text-align:center;line-height:1.5}
 .btn[hidden]{display:none}
 .soon{font-size:13px;color:var(--muted);text-align:center}
 .social{display:flex;gap:12px;margin-top:10px}
@@ -46,8 +52,10 @@ footer{margin-top:14px;font-size:11px;color:#7d6c78;text-align:center}
   <p class="sub">Что мужчины думают, но не говорят.<br>Как общаться, чтобы он давал больше внимания, заботы и серьёзности.</p>
 
   <!-- Ссылки на оплату: вписать в href, кнопка появится сама -->
-  <a class="btn main" id="pay-card" href="https://web.tribute.tg/p/Ap8" target="_blank" rel="noopener">📖 Купить книгу картой</a>
-  <a class="btn alt" id="pay-paypal" href="https://www.paypal.com/ncp/payment/9Y5P5LD27JMGS" target="_blank" rel="noopener">Купить через PayPal</a>
+  <a class="btn main" id="pay-card" href="https://web.tribute.tg/p/Ap8" target="_blank" rel="noopener"><span>📖 Купить картой · $19</span><small>Visa, Mastercard, МИР — карты любой страны</small></a>
+  <a class="btn alt" id="pay-paypal" href="https://www.paypal.com/ncp/payment/9Y5P5LD27JMGS" target="_blank" rel="noopener"><span>Купить через PayPal · $19</span><small>аккаунт PayPal или карта</small></a>
+  <div class="pays" aria-label="Способы оплаты"><span>VISA</span><span class="mc"><i></i><i></i>&nbsp;mastercard</span><span class="mir">МИР</span><span class="pp">Pay<b>Pal</b></span></div>
+  <p class="safe">🔒 Безопасная оплата · книга PDF сразу после оплаты</p>
   <p class="soon" id="soon" hidden>Продажа откроется совсем скоро 🤍</p>
 
   <nav class="social" aria-label="Соцсети">
